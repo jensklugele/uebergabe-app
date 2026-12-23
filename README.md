@@ -1,52 +1,75 @@
 <div align="center">
 
-<img src="bilder/uebersicht.png" alt="Übergabe-App: Übergabeprotokoll auf dem Handy" width="100%">
+<img src="bilder/uebergabekontor.png" alt="Übergaben einfach gemacht: Tablet mit Abnahmeprotokoll, erkannter Anschrift, Raumzustand und zwei Unterschriften" width="100%">
 
-# Übergabe-App
+# Übergabekontor
 
-**Wohnungs- und Zimmerübergaben digital, direkt vor Ort.**
+**Übergaben einfach gemacht.**
 
-<sub>Schaubild mit erfundenen Beispieldaten</sub>
+<sub>Alle Bilder sind Schaubilder oder Ansichten mit erfundenen Daten. Früherer Name: Übergabe-App.</sub>
 
 </div>
 
 ---
 
-## Worum es geht
+Jede Wohnungsübergabe kennt diesen Moment: Das Klemmbrett liegt auf der Fensterbank, der Kuli streikt, jemand sucht die Zählernummer, und abends tippt einer alles noch einmal ab.
 
-Bei jeder Wohnungsübergabe dasselbe: Zettel auf dem Klemmbrett, Zählerstände abschreiben, Schlüssel
-zählen, Mängel notieren, hinterher alles abtippen. Die Übergabe-App ersetzt das durch ein sauberes
-Protokoll auf dem Handy oder Tablet, das noch in der Wohnung fertig und unterschrieben ist.
+Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. Du betrittst die Wohnung, die App schlägt anhand des Standorts die Anschrift vor. Du gehst durch die Räume und sagst, was du siehst. Die App schreibt mit. Am Ende unterschreiben alle auf dem Display, und das Protokoll ist fertig.
 
-Entwickelt im Leipziger Hausmeisterbetrieb, für Ein- und Auszüge in Mietwohnungen und für
-Zimmerübergaben in Wohngemeinschaften und Zimmervermietungen.
+<img src="bilder/ablauf.png" alt="Ablauf in fünf Schritten: Ankommen, Aufsprechen, Fotografieren, Unterschreiben, Fertig" width="100%">
 
-## Was die App kann
+## Von der Steckdose bis zur Abzugshaube
+
+Das Protokoll führt Raum für Raum durch die Wohnung. Jeder Punkt lässt sich als in Ordnung, mangelhaft, fehlend oder nicht vorhanden festhalten, mit Fotos und mit Text. Den Text kannst du tippen oder sprechen.
 
 | | |
 |---|---|
-| 🔢 **Zählerstände** | Strom, Wasser, Heizung mit Zählernummer erfassen |
-| 🔑 **Schlüssel** | Art und Anzahl jedes Schlüssels festhalten |
-| 🏠 **Räume und Inventar** | Raum für Raum prüfen, Gegenstände als vorhanden, mangelhaft oder „nicht vorhanden“ markieren |
-| 📷 **Mängel mit Fotos** | Jeder Mangel mit Bild und Beschreibung |
-| ✍️ **Unterschrift auf dem Display** | Mieter und Vermieter unterschreiben direkt, auch der Fall „Unterschrift verweigert“ ist vorgesehen |
-| 🛡️ **Datenschutz** | Datenschutzhinweise werden bei der Unterschrift mit angezeigt |
-| 📱 **QR-Code** | App per QR-Code auf jedem Handy öffnen, ohne Installation |
-| ☁️ **Datenbank** | Protokolle liegen in einer PostgreSQL-Datenbank (Supabase, Region Frankfurt) |
+| **Räume** | Wände, Decken, Fußböden und Parkett, Fenster, Türen, Balkon |
+| **Technik** | Steckdosen, Leuchten, Heizkörper, Herd, Dunstabzug, Rauchwarnmelder |
+| **Zähler** | Strom, Gas, Wasser und Heizung mit Nummer, Stand und Foto |
+| **Schlüssel** | Haustür, Wohnung, Zimmer, Briefkasten und Keller mit Anzahl |
+| **Zustand** | Malerzustand, Sauberkeit, zum Beispiel besenrein, und offene Vereinbarungen |
 
-## Grundsatz
+## Ein Protokoll für beide Seiten
 
-Ein Protokoll muss sich **immer abschließen lassen**, auch wenn vor Ort etwas fehlt oder jemand nicht
-unterschreiben will. Genau daran scheitern Papierformulare und viele Apps in der Praxis.
+Mieter und Verwaltung bekommen dasselbe Dokument. Es hält fest, was beide gesehen und unterschrieben haben. Nach dem Abschluss wird es festgeschrieben und lässt sich nicht mehr still und leise ändern.
 
-## Stand und Mitmachen
+Will jemand nicht unterschreiben oder ist nicht da, bleibt die Übergabe trotzdem nicht hängen. Die App hält den Grund fest, und das Protokoll lässt sich abschließen.
 
-Die App ist im Betrieb im Einsatz und wird weiterentwickelt. Der Programmcode wird hier
-schrittweise veröffentlicht. Ideen und Verbesserungen sind willkommen, als **Issue** oder **Pull Request**.
+Datenschutz gehört zum Ablauf: Die Hinweise nach DSGVO werden vor der Unterschrift gezeigt und bestätigt. Die Protokolle liegen in einer Datenbank in Frankfurt.
 
-Verwandte Projekte: [Kontor](https://github.com/jensklugele/kontor-frei) (Rechnungen) ·
-[Postkontor](https://github.com/jensklugele/postkontor) (E-Mail) ·
-[Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero) (Spiel)
+## Übergabe fertig, Rechnungsentwurf auch
+
+Wer mit [Kontor](https://github.com/jensklugele/kontor-frei) arbeitet, tippt nach der Übergabe nichts mehr ab. Jede abgeschlossene Übergabe steht dort bereit, mit Datum, Objekt und Protokollnummer. Anhaken, Entwurf prüfen, festschreiben, und die Übergabe ist mit Nachweis abgerechnet. Danach ist sie als berechnet vermerkt, damit nichts doppelt in Rechnung geht.
+
+<img src="bilder/kontor-rechnung.png" alt="Bereich Übergabekontor im Rechnungsprogramm Kontor mit offenen und abgerechneten Übergaben" width="100%">
+
+## Stand
+
+```
+C:\UEBERGABE> STATUS.EXE
+
+  Klemmbrett ............... nicht gefunden
+  Kugelschreiber ........... wird nicht mehr benoetigt
+  Protokoll auf dem Tablet . im taeglichen Einsatz
+  Neue Fassung 2.0 ......... fertig, Einfuehrung laeuft
+  Rechnungsentwurf Kontor .. Testversion
+  Programm Mac / Windows ... in Vorbereitung
+
+  Bereit._
+```
+
+Die Fassung 2.0 bringt den Versand über das eigene Postfach, ein Adressbuch, eine Vorschau vor dem Festschreiben und die Arbeit ohne Netz. Protokolle werden dann übertragen, sobald wieder Verbindung da ist.
+
+**Gut zu wissen:** Die Anschrift zum Standort kommt von OpenStreetMap und braucht Internet. Das Mitschreiben nutzt die Spracherkennung des Browsers. Je nach Gerät braucht auch sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
+
+## Woher das kommt
+
+Das Übergabekontor kommt aus einem Leipziger Hausmeisterbetrieb und wird dort im Alltag benutzt. Die Ideen stammen von der Baustelle, aus dem Treppenhaus und aus leeren Wohnungen. Entwickelt wird es im Gespräch mit Claude. Dazu kommen Supabase für die Datenbank, IONOS für den Mailversand und OpenStreetMap für die Anschriften.
+
+Der Programmcode wird hier schrittweise veröffentlicht. Ideen und Erfahrungen aus der Praxis sind willkommen, am einfachsten als **Issue**.
+
+Verwandte Projekte: [Kontor](https://github.com/jensklugele/kontor-frei) (Rechnungen) · [Postkontor](https://github.com/jensklugele/postkontor) (E-Mail) · [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero) (Spiel)
 
 ## Lizenz
 
