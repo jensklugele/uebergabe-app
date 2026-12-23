@@ -36,6 +36,14 @@ Das Protokoll führt Raum für Raum durch die Wohnung. Jeder Punkt lässt sich a
 | **Schlüssel** | Haustür, Wohnung, Zimmer, Briefkasten und Keller mit Anzahl |
 | **Zustand** | Malerzustand, Sauberkeit, zum Beispiel besenrein, und offene Vereinbarungen |
 
+## Fotos, die für sich sprechen
+
+Fotografiert wird mitten in der Übergabe, genau dort, wo etwas auffällt. Du stehst vor dem Kratzer im Parkett, tippst auf den Punkt und machst das Bild. Es gehört damit sofort zum richtigen Raum und zur richtigen Stelle, und niemand muss abends überlegen, welches Foto zu welcher Wohnung gehört.
+
+Im fertigen Protokoll steht bei jedem Punkt, welche Fotos dazugehören. Am Ende folgt die Fotodokumentation: alle Bilder der Reihe nach, durchnummeriert und mit Raum und Gegenstand beschriftet, vom Fußboden im Flur bis zum Zählerstand. Beim Aufnehmen bekommt jedes Foto einen Stempel mit Datum, Uhrzeit, Anschrift und Protokollnummer, dazu die Koordinaten, wenn der Standort erfasst ist.
+
+So können Eigentümer und Hausverwaltung auch Monate später nachvollziehen, in welchem Zustand die Wohnung am Tag der Übergabe oder Abnahme war, ohne selbst dabei gewesen zu sein.
+
 ## Ein Protokoll für beide Seiten
 
 Mieter und Verwaltung bekommen dasselbe Dokument. Es hält fest, was beide gesehen und unterschrieben haben. Nach dem Abschluss wird es festgeschrieben und lässt sich nicht mehr still und leise ändern.
