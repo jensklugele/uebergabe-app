@@ -1,16 +1,21 @@
 <div align="center">
 
-<img src="bilder/uebergabekontor.png" alt="Übergaben einfach gemacht: Tablet mit Abnahmeprotokoll, erkannter Anschrift, Raumzustand und zwei Unterschriften" width="100%">
+<img src="bilder/banner.svg" alt="Übergabekontor. Übergaben einfach gemacht." width="100%">
 
 # Übergabekontor
 
 **Übergaben einfach gemacht.**
 
-<sub>Alle Bilder zeigen erfundene Daten. Früherer Name: Übergabe-App.</sub>
+Protokoll, Fotos und Unterschrift direkt vor Ort. Auch ohne Netz.<br><sub>Im eigenen Betrieb im Einsatz · Tablet, Mac und Windows · Früherer Name: Übergabe-App</sub>
 
 </div>
 
+<p align="center"><a href="https://github.com/jensklugele/jensklugele">Startseite</a> · <a href="https://github.com/jensklugele/kontor-frei">Kontor</a> · <a href="https://github.com/jensklugele/postkontor">Postkontor</a> · <b>Übergabekontor</b> · <a href="https://github.com/jensklugele/hausmeister-hero">Hausmeister Hero</a></p>
+
 ---
+
+<img src="bilder/uebergabekontor.png" alt="Übergaben einfach gemacht: Tablet mit Abnahmeprotokoll, erkannter Anschrift, Raumzustand und zwei Unterschriften" width="100%">
+<p align="center"><sub>Alle Bilder zeigen erfundene Daten.</sub></p>
 
 Jede Wohnungsübergabe kennt diesen Moment: Das Klemmbrett liegt auf der Fensterbank, der Kuli streikt, jemand sucht die Zählernummer, und abends tippt einer alles noch einmal ab.
 
@@ -94,10 +99,17 @@ Das Übergabekontor kommt aus einem Leipziger Hausmeisterbetrieb und wird dort i
 
 Der Programmcode wird hier schrittweise veröffentlicht. Ideen und Erfahrungen aus der Praxis sind willkommen, am einfachsten als **Issue**.
 
-Verwandte Projekte: [Kontor](https://github.com/jensklugele/kontor-frei) (Rechnungen) · [Postkontor](https://github.com/jensklugele/postkontor) (E-Mail) · [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero) (Spiel)
-
 ## Lizenz
 
 Apache-2.0, siehe [LICENSE](LICENSE).
 
-<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig</sub></p>
+## Das Kontor-Universum
+
+| | |
+|---|---|
+| [**Startseite**](https://github.com/jensklugele/jensklugele) | Wer dahintersteckt, und wie alles zusammenhängt |
+| [**Kontor**](https://github.com/jensklugele/kontor-frei) | Rechnungen schreiben, auch per Sprache |
+| [**Postkontor**](https://github.com/jensklugele/postkontor) | E-Mail mit einer KI im eigenen Rechner |
+| [**Hausmeister Hero**](https://github.com/jensklugele/hausmeister-hero) | Das Spiel zum Feierabend |
+
+<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig<br>Ideen aus dem Handwerk, Code aus der KI, Daten in der eigenen Hand.</sub></p>
