@@ -60,7 +60,7 @@ C:\UEBERGABE> STATUS.EXE
   Klemmbrett ............... nicht gefunden
   Kugelschreiber ........... wird nicht mehr benoetigt
   Protokoll auf dem Tablet . im taeglichen Einsatz
-  Neue Fassung 2.1 ......... fertig, Einfuehrung laeuft
+  Neue Fassung 2.1 ......... online, Server in Berlin
   Kein Netz im Keller ...... kein Problem
   Rechnungsentwurf Kontor .. Testversion
   Programm Mac / Windows ... Testversion
