@@ -40,7 +40,9 @@ Datenschutz gehört zum Ablauf: Die Hinweise nach DSGVO werden vor der Unterschr
 
 ## Übergabe fertig, Rechnungsentwurf auch
 
-Wer mit [Kontor](https://github.com/jensklugele/kontor-frei) arbeitet, tippt nach der Übergabe nichts mehr ab. Jede abgeschlossene Übergabe steht dort bereit, mit Datum, Objekt und Protokollnummer. Anhaken, Entwurf prüfen, festschreiben, und die Übergabe ist mit Nachweis abgerechnet. Danach ist sie als berechnet vermerkt, damit nichts doppelt in Rechnung geht.
+Der Schlüssel ist übergeben, und die Rechnung ist schon vorbereitet. Wer mit [Kontor](https://github.com/jensklugele/kontor-frei) arbeitet, findet dort jede abgeschlossene Übergabe mit Datum, Objekt und Protokollnummer. Ein Haken genügt, und daraus wird ein Rechnungsentwurf an den Eigentümer oder die Hausverwaltung. Auch mehrere Übergaben passen auf eine Rechnung.
+
+Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rechnungsnummer. Danach ist die Rechnung gegen Änderungen gesperrt, jeder Schritt steht im Protokoll, und eine Korrektur geht nur über ein Storno. Die Protokollnummer steht in der Rechnung, so sieht der Auftraggeber sofort, wofür er bezahlt. Die Übergabe ist als berechnet vermerkt, damit nichts doppelt in Rechnung geht.
 
 <img src="bilder/kontor-rechnung.png" alt="Bereich Übergabekontor im Rechnungsprogramm Kontor mit offenen und abgerechneten Übergaben" width="100%">
 
