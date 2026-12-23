@@ -74,10 +74,6 @@ Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rech
 
 <img src="bilder/kontor-rechnung.png" alt="Bereich Übergabekontor im Rechnungsprogramm Kontor mit offenen und abgerechneten Übergaben" width="100%">
 
-## Stand
-
-<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.1 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
-
 ## Auch ohne Netz
 
 <img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%">
@@ -87,6 +83,10 @@ Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die 
 Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, stehen Name und Mailadresse gleich mit im Protokoll.
 
 **Gut zu wissen:** Die Anschriften zum Standort kommen von OpenStreetMap. Das Mitschreiben nutzt die Spracherkennung des Browsers. Je nach Gerät braucht sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
+
+## Stand
+
+<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.1 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
 
 ## Woher das kommt
 
