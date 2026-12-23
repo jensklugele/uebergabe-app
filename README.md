@@ -6,13 +6,17 @@
 
 **Übergaben einfach gemacht.**
 
-<sub>Alle Bilder sind Schaubilder oder Ansichten mit erfundenen Daten. Früherer Name: Übergabe-App.</sub>
+<sub>Alle Bilder zeigen erfundene Daten. Früherer Name: Übergabe-App.</sub>
 
 </div>
 
 ---
 
 Jede Wohnungsübergabe kennt diesen Moment: Das Klemmbrett liegt auf der Fensterbank, der Kuli streikt, jemand sucht die Zählernummer, und abends tippt einer alles noch einmal ab.
+
+Wer mit Disketten und dem blinkenden Cursor groß geworden ist, weiß noch: Computer sollten uns einmal Arbeit abnehmen. Hier tun sie es endlich. `:-)`
+
+<img src="bilder/dos-start.svg" alt="Grüner DOS-Bildschirm mit einem Haus aus Satzzeichen: Klemmbrett und Kugelschreiber nicht gefunden, Tablet OK" width="100%">
 
 Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. Du betrittst die Wohnung, die App schlägt anhand des Standorts die Anschrift vor. Du gehst durch die Räume und sagst, was du siehst. Die App schreibt mit. Am Ende unterschreiben alle auf dem Display, und das Protokoll ist fertig.
 
@@ -40,13 +44,21 @@ Das Protokoll führt Raum für Raum durch die Wohnung. Jeder Punkt lässt sich a
 
 Fotografiert wird mitten in der Übergabe, genau dort, wo etwas auffällt. Du stehst vor dem Kratzer im Parkett, tippst auf den Punkt und machst das Bild. Es gehört damit sofort zum richtigen Raum und zur richtigen Stelle, und niemand muss abends überlegen, welches Foto zu welcher Wohnung gehört.
 
+<img src="bilder/dos-fotos.svg" alt="Grüner DOS-Bildschirm mit einer Kamera aus Satzzeichen und vier Beispielfotos" width="100%">
+
 Im fertigen Protokoll steht bei jedem Punkt, welche Fotos dazugehören. Am Ende folgt die Fotodokumentation: alle Bilder der Reihe nach, durchnummeriert und mit Raum und Gegenstand beschriftet, vom Fußboden im Flur bis zum Zählerstand. Beim Aufnehmen bekommt jedes Foto einen Stempel mit Datum, Uhrzeit, Anschrift und Protokollnummer, dazu die Koordinaten, wenn der Standort erfasst ist.
 
-So können Eigentümer und Hausverwaltung auch Monate später nachvollziehen, in welchem Zustand die Wohnung am Tag der Übergabe oder Abnahme war, ohne selbst dabei gewesen zu sein.
+<img src="bilder/fotodokumentation.png" alt="Fotodokumentation aus einem Musterprotokoll: Schlüssel, Kratzer im Parkett, gerissene Steckdose und Stromzähler, jeweils mit Stempel und Beschriftung" width="100%">
+
+So können Eigentümer und Hausverwaltung auch Monate später nachvollziehen, in welchem Zustand die Wohnung am Tag der Übergabe oder Abnahme war, ohne selbst dabei gewesen zu sein. Früher lagen solche Bilder im Schuhkarton neben den Disketten. `[o_o]`
 
 ## Ein Protokoll für beide Seiten
 
 Mieter und Verwaltung bekommen dasselbe Dokument. Es hält fest, was beide gesehen und unterschrieben haben. Nach dem Abschluss wird es festgeschrieben und lässt sich nicht mehr still und leise ändern.
+
+<img src="bilder/beispielprotokoll.png" alt="Musterprotokoll mit drei Seiten: Zustand Raum für Raum, Fotodokumentation und Unterschriften von Mieterin und Hausmeisterservice" width="100%">
+
+<sub>Musterprotokoll aus der App. Namen, Bilder, Unterschriften und Stempel sind erfunden.</sub>
 
 Will jemand nicht unterschreiben oder ist nicht da, bleibt die Übergabe trotzdem nicht hängen. Die App hält den Grund fest, und das Protokoll lässt sich abschließen.
 
@@ -54,7 +66,9 @@ Datenschutz gehört zum Ablauf: Die Hinweise nach DSGVO werden vor der Unterschr
 
 ## Übergabe fertig, Rechnungsentwurf auch
 
-Der Schlüssel ist übergeben, und die Rechnung ist schon vorbereitet. Wer mit [Kontor](https://github.com/jensklugele/kontor-frei) arbeitet, findet dort jede abgeschlossene Übergabe mit Datum, Objekt und Protokollnummer. Ein Haken genügt, und daraus wird ein Rechnungsentwurf an den Eigentümer oder die Hausverwaltung. Auch mehrere Übergaben passen auf eine Rechnung.
+<img src="bilder/dos-rechnung.svg" alt="Grüner DOS-Bildschirm mit einem Drucker aus Satzzeichen: Übergabe als Rechnungsentwurf übernommen" width="100%">
+
+Der Schlüssel ist übergeben, und die Rechnung ist schon vorbereitet. `o-/\/\  ;-)` Wer mit [Kontor](https://github.com/jensklugele/kontor-frei) arbeitet, findet dort jede abgeschlossene Übergabe mit Datum, Objekt und Protokollnummer. Ein Haken genügt, und daraus wird ein Rechnungsentwurf an den Eigentümer oder die Hausverwaltung. Auch mehrere Übergaben passen auf eine Rechnung.
 
 Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rechnungsnummer. Danach ist die Rechnung gegen Änderungen gesperrt, jeder Schritt steht im Protokoll, und eine Korrektur geht nur über ein Storno. Die Protokollnummer steht in der Rechnung, so sieht der Auftraggeber sofort, wofür er bezahlt. Die Übergabe ist als berechnet vermerkt, damit nichts doppelt in Rechnung geht.
 
@@ -62,21 +76,11 @@ Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rech
 
 ## Stand
 
-```
-C:\UEBERGABE> STATUS.EXE
-
-  Klemmbrett ............... nicht gefunden
-  Kugelschreiber ........... wird nicht mehr benoetigt
-  Protokoll auf dem Tablet . im taeglichen Einsatz
-  Neue Fassung 2.1 ......... online, Server in Berlin
-  Kein Netz im Keller ...... kein Problem
-  Rechnungsentwurf Kontor .. Testversion
-  Programm Mac / Windows ... Testversion
-
-  Bereit._
-```
+<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.1 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
 
 ## Auch ohne Netz
+
+<img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%">
 
 Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.1 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
 
