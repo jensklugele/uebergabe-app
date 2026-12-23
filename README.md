@@ -18,6 +18,12 @@ Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. D
 
 <img src="bilder/ablauf.png" alt="Ablauf in fünf Schritten: Ankommen, Aufsprechen, Fotografieren, Unterschreiben, Fertig" width="100%">
 
+## So sieht es aus
+
+| Startseite | Vorschau vor dem Festschreiben |
+|---|---|
+| <img src="bilder/app-start.png" alt="Startseite mit Wohnungsübergabe, Wohnungsabnahme und Zimmerübergaben"> | <img src="bilder/app-vorschau.png" alt="Vorschau eines Abnahmeprotokolls mit erfundenen Daten und dem Knopf Unveränderlich festschreiben"> |
+
 ## Von der Steckdose bis zur Abzugshaube
 
 Das Protokoll führt Raum für Raum durch die Wohnung. Jeder Punkt lässt sich als in Ordnung, mangelhaft, fehlend oder nicht vorhanden festhalten, mit Fotos und mit Text. Den Text kannst du tippen oder sprechen.
@@ -54,16 +60,21 @@ C:\UEBERGABE> STATUS.EXE
   Klemmbrett ............... nicht gefunden
   Kugelschreiber ........... wird nicht mehr benoetigt
   Protokoll auf dem Tablet . im taeglichen Einsatz
-  Neue Fassung 2.0 ......... fertig, Einfuehrung laeuft
+  Neue Fassung 2.1 ......... fertig, Einfuehrung laeuft
+  Kein Netz im Keller ...... kein Problem
   Rechnungsentwurf Kontor .. Testversion
-  Programm Mac / Windows ... in Vorbereitung
+  Programm Mac / Windows ... Testversion
 
   Bereit._
 ```
 
-Die Fassung 2.0 bringt den Versand über das eigene Postfach, ein Adressbuch, eine Vorschau vor dem Festschreiben und die Arbeit ohne Netz. Protokolle werden dann übertragen, sobald wieder Verbindung da ist.
+## Auch ohne Netz
 
-**Gut zu wissen:** Die Anschrift zum Standort kommt von OpenStreetMap und braucht Internet. Das Mitschreiben nutzt die Spracherkennung des Browsers. Je nach Gerät braucht auch sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
+Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.1 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
+
+Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, stehen Name und Mailadresse gleich mit im Protokoll.
+
+**Gut zu wissen:** Die Anschriften zum Standort kommen von OpenStreetMap. Das Mitschreiben nutzt die Spracherkennung des Browsers. Je nach Gerät braucht sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
 
 ## Woher das kommt
 
