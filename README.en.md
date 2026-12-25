@@ -35,7 +35,31 @@ With Übergabekontor the report writes itself while the handover is happening. Y
 |---|---|
 | <img src="bilder/app-start.png" alt="Home screen with flat handover, move-out inspection and room handovers"> | <img src="bilder/app-vorschau.png" alt="Preview of a move-out report with made-up data"> |
 
-## Fresh from the workshop: versions 2.2 and 2.3
+## Fresh from the workshop: versions 2.4 to 2.7
+
+Version 2.3 was supposed to be the last one on Christmas Day. Supposed to. Then came another coffee, and with it four more versions. All of them are tested on the computer, and since that evening version 2.7 has been live on the server. `[########] DONE. PLEASE INSERT COOKIES`
+
+**The report has dressed up.** A handover report is a serious piece of paper that ends up with tenants, owners and property managers. Now it looks the part: a white letterhead with the company logo that is also on the invoices, the address next to it and the Leipzig skyline as a fine line. The key figures come first, then the flat room by room. There are no large areas of colour. Anyone who still feeds an inkjet printer knows why.
+
+<p align="center">📄 <a href="muster/Musterprotokoll-Wohnungsabnahme.pdf"><b>Sample move-out report</b></a> · 📄 <a href="muster/Musterprotokoll-Wohnungsuebergabe.pdf"><b>Sample move-in report</b></a><br><sub>Both PDFs come straight from the app and are in German. People, building, pictures, meter readings and stamp are made up.</sub></p>
+
+Whatever has been signed stays untouched: reports locked earlier keep their old look. A contract does not change its suit afterwards either.
+
+**A safe for your pocket.** The tablet holds names, addresses and signatures that are nobody else's business. If you leave it lying around, the picture turns milky after ten seconds, and after thirty seconds it is locked. It opens with a PIN or, if you like, with your face or fingerprint. The wheel turns with the last digit, no enter key needed. If you do not want a PIN, leave it out. `PASSWORD: ********  (NO, NOT 1234)`
+
+<img src="bilder/app-tresor.png" alt="Lock screen in dark purple with a golden compass wheel and a number pad" width="100%">
+
+**Day shift and night shift.** A bright stairwell calls for a bright screen, a dark basement for a dark one. A button at the top has three positions: light, dark and automatic. Automatic follows the setting of the device.
+
+<img src="bilder/app-nacht.png" alt="Home screen of Übergabekontor in dark mode, made-up data" width="100%">
+
+**Talk to it, and more than once.** Safari on the latest iPad had a quirk: it listened the first time and then played deaf. The app now says a short "Bitte" before each recording and wakes it up again. In a simulation on the computer this works, on the real tablet it is being tried out right now.
+
+**All apps cut from the same cloth.** Übergabekontor, Müllkontor (bins) and Winterkontor (winter service) now share the same header, the same colours, the same update search and a visible version number. If you know one, you know them all.
+
+<img src="bilder/drei-apps-en.png" alt="Three tablets side by side: Übergabekontor, Müllkontor and Winterkontor with the same look, made-up data" width="100%">
+
+## Already built in: versions 2.2 and 2.3
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-werkstatt-en.svg"><img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet is done" width="100%"></picture>
 
@@ -103,7 +127,7 @@ That way owners and property managers can still see months later what condition 
 
 Tenant and property manager get the same document. It records what both have seen and signed. Once it is completed it is locked, and nobody can quietly change it any more.
 
-<img src="bilder/beispielprotokoll.png" alt="Sample report with three pages: condition room by room, photo documentation and signatures" width="100%">
+<img src="bilder/beispielprotokoll.png" alt="Three pages of a sample report: cover with letterhead and building, condition room by room, legal notes and signatures" width="100%">
 
 <sub>Sample report from the app. Names, pictures, signatures and stamp are made up.</sub>
 
@@ -125,7 +149,7 @@ You check the draft and lock it. Only then does Kontor assign the invoice number
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-netz-en.svg"><img src="bilder/dos-netz-en.svg" alt="Green DOS screen: drive INTERNET not ready, ignore selected, everything is saved on the device" width="100%"></picture>
 
-Basements, new buildings and thick walls often mean no signal. That is why version 2.3 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
+Basements, new buildings and thick walls often mean no signal. That is why the app has run entirely on the device since version 2.3: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
 
 The address book comes from Kontor. If a building clearly belongs to one customer, their name and e-mail address are already in the report.
 
@@ -133,7 +157,7 @@ The address book comes from Kontor. If a building clearly belongs to one custome
 
 ## Status
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-status-en.svg"><img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.3 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-status-en.svg"><img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.7 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%"></picture>
 
 ## Where it comes from
 

@@ -33,9 +33,33 @@ Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. D
 
 | Startseite | Vorschau vor dem Festschreiben |
 |---|---|
-| <img src="bilder/app-start.png" alt="Startseite mit Wohnungsübergabe, Wohnungsabnahme und Zimmerübergaben"> | <img src="bilder/app-vorschau.png" alt="Vorschau eines Abnahmeprotokolls mit erfundenen Daten und dem Knopf Unveränderlich festschreiben"> |
+| <img src="bilder/app-start.png" alt="Startseite mit Wohnungsübergabe, Wohnungsabnahme und Zimmerübergaben"> | <img src="bilder/app-vorschau.png" alt="Vorschau eines Abnahmeprotokolls mit erfundenen Daten und dem Knopf Festschreiben und versenden"> |
 
-## Frisch aus der Werkstatt: Fassung 2.2 und 2.3
+## Frisch aus der Werkstatt: Fassung 2.4 bis 2.7
+
+Eigentlich war am ersten Feiertag nach der 2.3 Schluss. Eigentlich. Dann kam noch ein Kaffee und mit ihm vier weitere Fassungen. Alle sind am Rechner geprüft, und seit dem Abend läuft die 2.7 auf dem Server. `[########] FERTIG. BITTE KEKSE NACHLEGEN`
+
+**Das Protokoll hat sich fein gemacht.** Ein Protokoll ist ein ernstes Papier, das Mieter, Eigentümer und Verwaltung in die Hand bekommen. Genau so sieht es jetzt aus: weißer Briefkopf mit dem Firmenlogo, das auch auf den Rechnungen steht, daneben die Anschrift und die Leipziger Skyline als feine Linie. Vorne stehen die wichtigsten Zahlen, dahinter folgt Raum für Raum. Große Farbflächen gibt es nicht. Wer noch einen Tintenstrahler füttert, weiß warum.
+
+<p align="center">📄 <a href="muster/Musterprotokoll-Wohnungsabnahme.pdf"><b>Muster einer Wohnungsabnahme</b></a> · 📄 <a href="muster/Musterprotokoll-Wohnungsuebergabe.pdf"><b>Muster einer Wohnungsübergabe</b></a><br><sub>Beide PDF kommen aus der App. Personen, Haus, Bilder, Zählerstände und Stempel sind erfunden.</sub></p>
+
+Was schon unterschrieben ist, bleibt unangetastet: Früher festgeschriebene Protokolle behalten ihr altes Aussehen. Ein Vertrag zieht sich nachträglich auch keinen neuen Anzug an.
+
+**Ein Tresor für die Hosentasche.** Auf dem Tablet stehen Namen, Anschriften und Unterschriften, die niemanden etwas angehen. Bleibt es liegen, wird das Bild nach zehn Sekunden milchig, nach dreißig Sekunden ist es zu. Auf geht es mit einer PIN, wer mag mit Gesicht oder Fingerabdruck. Mit der letzten Ziffer dreht sich das Rad, eine Eingabetaste braucht es nicht. Wer keine PIN möchte, lässt sie weg. `PASSWORT: ********  (NEIN, NICHT 1234)`
+
+<img src="bilder/app-tresor.png" alt="Sperrbildschirm auf dunklem Lila mit goldenem Kompassrad und Zahlenfeld" width="100%">
+
+**Tagschicht und Nachtschicht.** Im hellen Treppenhaus braucht es ein helles Bild, im dunklen Keller ein dunkles. Oben sitzt dafür ein Knopf mit drei Stellungen: hell, dunkel und automatisch. Automatisch richtet sich die App nach der Einstellung des Geräts.
+
+<img src="bilder/app-nacht.png" alt="Startseite des Übergabekontors in der dunklen Ansicht, erfundene Daten" width="100%">
+
+**Sprechen, und zwar mehr als einmal.** Safari auf dem neuesten iPad hatte eine Eigenart: Beim ersten Mal hörte es zu, danach stellte es sich taub. Die App sagt jetzt vor jeder Aufnahme kurz „Bitte“ und weckt es damit wieder auf. Am Rechner nachgestellt klappt das, auf dem echten Tablet wird es gerade ausprobiert.
+
+**Alle Apps aus einem Guss.** Übergabekontor, Müllkontor und Winterkontor haben jetzt denselben Kopf, dieselben Farben, dieselbe Suche nach Updates und eine sichtbare Versionsnummer. Wer eine kennt, kennt alle.
+
+<img src="bilder/drei-apps.png" alt="Drei Tablets nebeneinander: Übergabekontor, Müllkontor und Winterkontor im gleichen Aussehen, erfundene Daten" width="100%">
+
+## Schon eingebaut: Fassung 2.2 und 2.3
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-werkstatt.svg"><img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet ist erledigt" width="100%"></picture>
 
@@ -103,9 +127,9 @@ So können Eigentümer und Hausverwaltung auch Monate später nachvollziehen, in
 
 Mieter und Verwaltung bekommen dasselbe Dokument. Es hält fest, was beide gesehen und unterschrieben haben. Nach dem Abschluss wird es festgeschrieben und lässt sich nicht mehr still und leise ändern.
 
-<img src="bilder/beispielprotokoll.png" alt="Musterprotokoll mit drei Seiten: Zustand Raum für Raum, Fotodokumentation und Unterschriften von Mieterin und Hausmeisterservice" width="100%">
+<img src="bilder/beispielprotokoll.png" alt="Drei Seiten aus einem Musterprotokoll: Deckblatt mit Briefkopf und Hausbild, Zustand Raum für Raum, rechtliche Hinweise und Unterschriften" width="100%">
 
-<sub>Musterprotokoll aus der App. Namen, Bilder, Unterschriften und Stempel sind erfunden.</sub>
+<sub>Musterprotokoll aus der App. Namen, Bilder, Unterschriften und Stempel sind erfunden. Zum Durchblättern: <a href="muster/Musterprotokoll-Wohnungsabnahme.pdf">Abnahme</a> und <a href="muster/Musterprotokoll-Wohnungsuebergabe.pdf">Übergabe</a> als PDF.</sub>
 
 Will jemand nicht unterschreiben oder ist nicht da, bleibt die Übergabe trotzdem nicht hängen. Die App hält den Grund fest, und das Protokoll lässt sich abschließen.
 
@@ -125,7 +149,7 @@ Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rech
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-netz.svg"><img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%"></picture>
 
-Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.3 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
+Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Seit Fassung 2.3 läuft die App deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
 
 Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, stehen Name und Mailadresse gleich mit im Protokoll.
 
@@ -133,7 +157,7 @@ Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, ste
 
 ## Stand
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-status.svg"><img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.3 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-status.svg"><img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.7 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%"></picture>
 
 ## Woher das kommt
 
