@@ -37,9 +37,9 @@ With Übergabekontor the report writes itself while the handover is happening. Y
 
 ## Fresh from the workshop: version 2.2
 
-<img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet comes next" width="100%">
+<img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet is done" width="100%">
 
-While others were carving the Christmas goose, we were tinkering. Version 2.2 is developed and tested on the computer. Next it moves to the tablet, where good old 2.1 keeps working until then.
+While others were carving the Christmas goose, we were tinkering. Version 2.2 is developed, tested on the computer and has been live on the server since 25 December 2026. Good old 2.1 has retired and now plays Tetris.
 
 **First, take a picture of the house.** Every handover now starts outside. One big start button, one photo, and the real building with its address sits at the top of the report. Whoever opens the PDF knows at once which house it is about. The picture also goes into the building directory and replaces the drawn little houses there. They were pretty, but drawn. `[^_^]`
 
@@ -117,7 +117,7 @@ You check the draft and lock it. Only then does Kontor assign the invoice number
 
 <img src="bilder/dos-netz-en.svg" alt="Green DOS screen: drive INTERNET not ready, ignore selected, everything is saved on the device" width="100%">
 
-Basements, new buildings and thick walls often mean no signal. That is why version 2.1 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
+Basements, new buildings and thick walls often mean no signal. That is why version 2.2 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
 
 The address book comes from Kontor. If a building clearly belongs to one customer, their name and e-mail address are already in the report.
 
@@ -125,7 +125,7 @@ The address book comes from Kontor. If a building clearly belongs to one custome
 
 ## Status
 
-<img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.1 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%">
+<img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.2 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%">
 
 ## Where it comes from
 

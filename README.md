@@ -37,9 +37,9 @@ Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. D
 
 ## Frisch aus der Werkstatt: Fassung 2.2
 
-<img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet kommt als Nächstes" width="100%">
+<img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet ist erledigt" width="100%">
 
-Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. Fassung 2.2 ist entwickelt und am Rechner getestet. Auf das Tablet zieht sie als Nächstes um, bis dahin arbeitet dort brav die 2.1 weiter.
+Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. Fassung 2.2 ist entwickelt, am Rechner getestet und seit dem 25. Dezember 2026 auf dem Server. Die alte 2.1 ist in Rente und spielt jetzt Tetris.
 
 **Erst mal das Haus knipsen.** Jede Übergabe beginnt jetzt draußen. Ein großer Startknopf, ein Foto, und oben im Protokoll steht das echte Gebäude mit Anschrift. Wer das PDF öffnet, sieht sofort, um welches Haus es geht. Das Bild wandert außerdem ins Gebäudeverzeichnis und löst dort die gemalten Häuschen ab. Die waren hübsch, aber eben gemalt. `[^_^]`
 
@@ -117,7 +117,7 @@ Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rech
 
 <img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%">
 
-Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.1 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
+Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.2 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
 
 Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, stehen Name und Mailadresse gleich mit im Protokoll.
 
@@ -125,7 +125,7 @@ Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, ste
 
 ## Stand
 
-<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.1 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
+<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.2 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
 
 ## Woher das kommt
 
