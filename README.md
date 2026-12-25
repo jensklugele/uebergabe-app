@@ -33,6 +33,34 @@ Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. D
 |---|---|
 | <img src="bilder/app-start.png" alt="Startseite mit Wohnungsübergabe, Wohnungsabnahme und Zimmerübergaben"> | <img src="bilder/app-vorschau.png" alt="Vorschau eines Abnahmeprotokolls mit erfundenen Daten und dem Knopf Unveränderlich festschreiben"> |
 
+## Frisch aus der Werkstatt: Fassung 2.2
+
+<img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet kommt als Nächstes" width="100%">
+
+Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. Fassung 2.2 ist entwickelt und am Rechner getestet. Auf das Tablet zieht sie als Nächstes um, bis dahin arbeitet dort brav die 2.1 weiter.
+
+**Erst mal das Haus knipsen.** Jede Übergabe beginnt jetzt draußen. Ein großer Startknopf, ein Foto, und oben im Protokoll steht das echte Gebäude mit Anschrift. Wer das PDF öffnet, sieht sofort, um welches Haus es geht. Das Bild wandert außerdem ins Gebäudeverzeichnis und löst dort die gemalten Häuschen ab. Die waren hübsch, aber eben gemalt. `[^_^]`
+
+<img src="bilder/app-hausfoto.png" alt="Erste Seite einer Abnahme mit Gebäudefoto und Anschrift, erfundene Daten" width="100%">
+
+**Jede Zeile kann alles.** Früher ging die Kamera erst an, wenn etwas kaputt war. Dabei ist ein heiler Fußboden auch ein schönes Motiv. Jetzt hat jede Zeile Textfeld, Mikrofon und Kamera, immer und ohne zu fragen.
+
+<img src="bilder/app-zeilen.png" alt="Räume und Zustand: jede Zeile mit Bemerkung, Mikrofon und Kamera, erfundene Daten" width="100%">
+
+**Aus Gemurmel werden Sätze.** Im Treppenhaus spricht niemand druckreif. Aus „äh, da is links son Kratzer, fuffzehn Zentimeter, Mensch“ soll ein ordentlicher Satz mit Punkt und Komma werden. Dafür ist ein kleines Sprachmodell in einem Rechenzentrum in Berlin vorgesehen. Es darf glätten, aber nichts dazudichten: Ändert es eine Zahl oder verschluckt es ein „nicht“, gilt der gesprochene Wortlaut. Der Anschluss ist fertig verdrahtet, es fehlt noch der Schlüssel für die Steckdose.
+
+**Wer bist du, und wohin geht die Post?** Auf der ersten Seite wartet ein Kontaktformular: Name, Geburtsdatum, Telefon, E-Mail, alte oder neue Anschrift und bei Bedarf die IBAN, damit eine Rückzahlung aus der Kaution auch ankommt. Datenschutzhinweise lesen, Häkchen setzen, unterschreiben. Mit dieser Unterschrift beginnt die Übergabe.
+
+## Datenschutz, oder: Der Ausweis geht baden
+
+<img src="bilder/dos-datenschutz.svg" alt="Grüner DOS-Bildschirm: Lichtbild und Name bleiben, Ausweisnummer, Geburtsdatum und Zugangsnummer werden geschwärzt, Kopieren ins PDF wird verweigert" width="100%">
+
+Eigentlich reicht es, den Ausweis anzuschauen und einen Haken zu setzen. Wer freiwillig ein Bild dalassen möchte, legt die Karte in den Rahmen auf dem Bildschirm. Übrig bleiben zwei Fenster, Lichtbild und Name. Der Rest wird schwarz, und zwar schon auf dem Tablet, bevor etwas gespeichert wird. Quer darüber steht dick `KOPIE`.
+
+<img src="bilder/app-ausweis.png" alt="Erfundener Ausweis nach dem Schwärzen: nur Lichtbild und Name sind zu sehen, darüber steht KOPIE" width="100%">
+
+Das Bild bleibt in der App, kommt nie ins PDF und geht an niemanden weiter. Zieht jemand seine Zustimmung zurück, wird es gelöscht. Sprachaufnahmen legt die App nach dem Erkennen gar nicht erst ab. Unser Motto dazu stammt aus der Diskettenzeit: Was nicht drauf ist, kann auch keiner klauen. `(-_-)zzZ`
+
 ## Von der Steckdose bis zur Abzugshaube
 
 Das Protokoll führt Raum für Raum durch die Wohnung. Jeder Punkt lässt sich als in Ordnung, mangelhaft, fehlend oder nicht vorhanden festhalten, mit Fotos und mit Text. Den Text kannst du tippen oder sprechen.
@@ -87,7 +115,7 @@ Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die 
 
 Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, stehen Name und Mailadresse gleich mit im Protokoll.
 
-**Gut zu wissen:** Die Anschriften zum Standort kommen von OpenStreetMap. Das Mitschreiben nutzt die Spracherkennung des Browsers. Je nach Gerät braucht sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
+**Gut zu wissen:** Die Anschriften zum Standort kommen von OpenStreetMap. Das Mitschreiben nutzt bisher die Spracherkennung des Browsers. Je nach Gerät braucht sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
 
 ## Stand
 
