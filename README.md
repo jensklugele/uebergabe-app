@@ -51,6 +51,10 @@ Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. 
 
 **Wer bist du, und wohin geht die Post?** Auf der ersten Seite wartet ein Kontaktformular: Name, Geburtsdatum, Telefon, E-Mail, alte oder neue Anschrift und bei Bedarf die IBAN, damit eine Rückzahlung aus der Kaution auch ankommt. Datenschutzhinweise lesen, Häkchen setzen, unterschreiben. Mit dieser Unterschrift beginnt die Übergabe.
 
+**Wer kriegt denn nun die Post?** Bisher war das am Ende manchmal ein Ratespiel. Jetzt kommt vor dem Festschreiben eine Zusammenfassung: Haus, Mängel, Zähler, Schlüssel und das ganze Protokoll zum Aufklappen. Darunter stehen alle Beteiligten mit ihrer Mailadresse, also Mieter, Eigentümer und Hausverwaltung. Fehlt eine Adresse, meckert die App rechtzeitig, und du trägst sie an Ort und Stelle nach. Das geht auch noch nach dem Festschreiben. `[SENDEN] [ABBRECHEN] [KAFFEE]`
+
+<img src="bilder/app-versenden.png" alt="Fenster vor dem Versand mit Mieterin, Eigentümer, Hausverwaltung und einem weiteren Empfänger, erfundene Daten" width="100%">
+
 ## Datenschutz, oder: Der Ausweis geht baden
 
 <img src="bilder/dos-datenschutz.svg" alt="Grüner DOS-Bildschirm: Lichtbild und Name bleiben, Ausweisnummer, Geburtsdatum und Zugangsnummer werden geschwärzt, Kopieren ins PDF wird verweigert" width="100%">
