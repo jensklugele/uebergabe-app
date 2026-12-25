@@ -35,11 +35,11 @@ Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. D
 |---|---|
 | <img src="bilder/app-start.png" alt="Startseite mit Wohnungsübergabe, Wohnungsabnahme und Zimmerübergaben"> | <img src="bilder/app-vorschau.png" alt="Vorschau eines Abnahmeprotokolls mit erfundenen Daten und dem Knopf Unveränderlich festschreiben"> |
 
-## Frisch aus der Werkstatt: Fassung 2.2
+## Frisch aus der Werkstatt: Fassung 2.2 und 2.3
 
 <img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet ist erledigt" width="100%">
 
-Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. Fassung 2.2 ist entwickelt, am Rechner getestet und seit dem 25. Dezember 2026 auf dem Server. Die alte 2.1 ist in Rente und spielt jetzt Tetris.
+Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. Fassung 2.2 war noch warm, da kam am selben Nachmittag schon die 2.3 hinterher. Beide sind am Rechner getestet und seit dem 25. Dezember 2026 auf dem Server. Die alte 2.1 ist in Rente und spielt jetzt Tetris.
 
 **Erst mal das Haus knipsen.** Jede Übergabe beginnt jetzt draußen. Ein großer Startknopf, ein Foto, und oben im Protokoll steht das echte Gebäude mit Anschrift. Wer das PDF öffnet, sieht sofort, um welches Haus es geht. Das Bild wandert außerdem ins Gebäudeverzeichnis und löst dort die gemalten Häuschen ab. Die waren hübsch, aber eben gemalt. `[^_^]`
 
@@ -56,6 +56,14 @@ Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. 
 **Wer kriegt denn nun die Post?** Bisher war das am Ende manchmal ein Ratespiel. Jetzt kommt vor dem Festschreiben eine Zusammenfassung: Haus, Mängel, Zähler, Schlüssel und das ganze Protokoll zum Aufklappen. Darunter stehen alle Beteiligten mit ihrer Mailadresse, also Mieter, Eigentümer und Hausverwaltung. Fehlt eine Adresse, meckert die App rechtzeitig, und du trägst sie an Ort und Stelle nach. Das geht auch noch nach dem Festschreiben. `[SENDEN] [ABBRECHEN] [KAFFEE]`
 
 <img src="bilder/app-versenden.png" alt="Fenster vor dem Versand mit Mieterin, Eigentümer, Hausverwaltung und einem weiteren Empfänger, erfundene Daten" width="100%">
+
+**Ist das Update schon da?** Früher hieß es: App auf, warten, hoffen, App zu. Wie beim Kuchen ohne Fenster im Ofen. Jetzt sucht die App bei jedem Start selbst nach einer neuen Fassung und zeigt beim Laden Prozent, Megabyte und jedes einzelne Teil. Bricht das Netz ab, läuft die alte Fassung einfach weiter. Und wer gerade mitten im Protokoll steckt, wird nicht gestört. `[████████░░] 80 %`
+
+<img src="bilder/app-update.png" alt="Update-Anzeige auf dunklem Grund mit lila Punktregen: Prozentzahl, Fortschrittsbalken, geladene Megabyte und Versionsnummern" width="100%">
+
+**Südst 1 tauch.** Mehr muss man nicht tippen, und die App schlägt Südstraße 1 in 04425 Taucha vor. Dahinter steckt das amtliche Verzeichnis des Freistaats Sachsen mit fast einer Million Hausadressen. Es liegt auf dem eigenen Server, gesucht wird direkt auf dem Gerät. Was du tippst, erfährt also niemand, und die Straßen findet die App sogar ohne Netz.
+
+**Immer ein Ausgang.** Jedes Fenster hat oben ein „Zurück“ und ein Häuschen. Wer Häuser betreut, weiß: Fluchtwege gehören beschildert.
 
 ## Datenschutz, oder: Der Ausweis geht baden
 
@@ -117,15 +125,15 @@ Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rech
 
 <img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%">
 
-Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.2 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
+Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.3 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
 
 Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, stehen Name und Mailadresse gleich mit im Protokoll.
 
-**Gut zu wissen:** Die Anschriften zum Standort kommen von OpenStreetMap. Das Mitschreiben nutzt bisher die Spracherkennung des Browsers. Je nach Gerät braucht sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
+**Gut zu wissen:** Die Anschriften kommen aus dem amtlichen Verzeichnis des Freistaats Sachsen (GeoSN). Außerhalb Sachsens hilft bei der Standortsuche OpenStreetMap. Das Mitschreiben nutzt bisher die Spracherkennung des Browsers. Je nach Gerät braucht sie Internet und läuft über den Anbieter des Browsers. Die App ersetzt keine Rechtsberatung. Wer sie im eigenen Betrieb einsetzt, sollte Vertragstexte und Datenschutzhinweise prüfen lassen.
 
 ## Stand
 
-<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.2 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
+<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.3 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
 
 ## Woher das kommt
 

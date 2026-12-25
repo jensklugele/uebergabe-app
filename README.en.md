@@ -35,11 +35,11 @@ With Übergabekontor the report writes itself while the handover is happening. Y
 |---|---|
 | <img src="bilder/app-start.png" alt="Home screen with flat handover, move-out inspection and room handovers"> | <img src="bilder/app-vorschau.png" alt="Preview of a move-out report with made-up data"> |
 
-## Fresh from the workshop: version 2.2
+## Fresh from the workshop: versions 2.2 and 2.3
 
 <img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet is done" width="100%">
 
-While others were carving the Christmas goose, we were tinkering. Version 2.2 is developed, tested on the computer and has been live on the server since 25 December 2026. Good old 2.1 has retired and now plays Tetris.
+While others were carving the Christmas goose, we were tinkering. Version 2.2 was still warm when 2.3 followed the same afternoon. Both are tested on the computer and have been live on the server since 25 December 2026. Good old 2.1 has retired and now plays Tetris.
 
 **First, take a picture of the house.** Every handover now starts outside. One big start button, one photo, and the real building with its address sits at the top of the report. Whoever opens the PDF knows at once which house it is about. The picture also goes into the building directory and replaces the drawn little houses there. They were pretty, but drawn. `[^_^]`
 
@@ -56,6 +56,14 @@ While others were carving the Christmas goose, we were tinkering. Version 2.2 is
 **So who gets the mail?** This used to be a bit of a guessing game. Now there is a summary before the report is locked: building, defects, meters, keys and the whole report to unfold. Below it are all the people involved with their e-mail addresses: tenant, owner and property manager. If an address is missing, the app complains in time, and you add it right there. That still works after locking. `[SEND] [CANCEL] [COFFEE]`
 
 <img src="bilder/app-versenden.png" alt="Dialog before sending with tenant, owner, property manager and one more recipient, made-up data" width="100%">
+
+**Is the update there yet?** It used to be: open the app, wait, hope, close the app. Like baking a cake in an oven without a window. Now the app looks for a new version at every start and shows percent, megabytes and every single part while loading. If the connection drops, the old version simply keeps running. And if you are in the middle of a report, it leaves you alone. `[████████░░] 80 %`
+
+<img src="bilder/app-update.png" alt="Update screen on a dark background with purple dot rain: percentage, progress bar, megabytes loaded and version numbers" width="100%">
+
+**Südst 1 tauch.** That is all you need to type, and the app suggests Südstraße 1 in 04425 Taucha. Behind it is the official directory of the Free State of Saxony with almost a million building addresses. It sits on our own server and the search runs right on the device. So nobody learns what you type, and the app even finds the streets without a connection.
+
+**Always a way out.** Every window has a "back" button and a little house at the top. Anyone who looks after buildings knows that escape routes need signs.
 
 ## Privacy, or: the ID card goes dark
 
@@ -117,15 +125,15 @@ You check the draft and lock it. Only then does Kontor assign the invoice number
 
 <img src="bilder/dos-netz-en.svg" alt="Green DOS screen: drive INTERNET not ready, ignore selected, everything is saved on the device" width="100%">
 
-Basements, new buildings and thick walls often mean no signal. That is why version 2.2 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
+Basements, new buildings and thick walls often mean no signal. That is why version 2.3 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
 
 The address book comes from Kontor. If a building clearly belongs to one customer, their name and e-mail address are already in the report.
 
-**Good to know:** Addresses for a location come from OpenStreetMap. Dictation so far uses the browser's speech recognition. Depending on the device it needs internet and runs through the browser's provider. The app follows German rental practice and does not replace legal advice. If you use it in your own business, have your texts and privacy notices checked.
+**Good to know:** Addresses come from the official directory of the Free State of Saxony (GeoSN). Outside Saxony, OpenStreetMap helps with the location search. Dictation so far uses the browser's speech recognition. Depending on the device it needs internet and runs through the browser's provider. The app follows German rental practice and does not replace legal advice. If you use it in your own business, have your texts and privacy notices checked.
 
 ## Status
 
-<img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.2 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%">
+<img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.3 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%">
 
 ## Where it comes from
 
