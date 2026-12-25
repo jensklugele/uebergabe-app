@@ -1,0 +1,149 @@
+<div align="center">
+
+<img src="bilder/banner-en.svg" alt="Übergabekontor. Handovers made easy." width="100%">
+
+# Übergabekontor
+
+**Handovers made easy.**
+
+Report, photos and signatures on the spot. Even offline.<br><sub>In daily use in our own business · tablet, Mac and Windows · formerly called Übergabe-App · user interface in German</sub>
+
+</div>
+
+<p align="center"><a href="README.md">Deutsch</a> · <b>English</b></p>
+
+<p align="center"><a href="https://github.com/jensklugele/jensklugele/blob/main/README.en.md">Home</a> · <a href="https://github.com/jensklugele/kontor-frei/blob/main/README.en.md">Kontor</a> · <a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md">Postkontor</a> · <b>Übergabekontor</b> · <a href="https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md">Hausmeister Hero</a></p>
+
+---
+
+<img src="bilder/uebergabekontor.png" alt="Tablet with a move-out report, recognised address, room conditions and two signatures" width="100%">
+<p align="center"><sub>All pictures show made-up data. In case you wondered: "Übergabe" means handover, and you say it roughly like <i>UE-ber-gah-beh</i>.</sub></p>
+
+In Germany, moving in or out of a rented flat usually comes with a walk-through and a written report: What condition is each room in? What do the meters say? How many keys? Everybody who has done it knows the moment: the clipboard is lying on the windowsill, the pen is on strike, somebody is looking for the meter number, and in the evening one poor soul types it all up again.
+
+If you grew up with floppy disks and a blinking cursor, you remember: computers were once supposed to save us work. Here they finally do. `:-)`
+
+<img src="bilder/dos-start-en.svg" alt="Green DOS screen with an ASCII house: clipboard and pen not found, tablet OK" width="100%">
+
+With Übergabekontor the report writes itself while the handover is happening. You enter the flat and the app suggests the address from your location. You walk through the rooms and say what you see. The app takes notes. At the end everybody signs on the screen, and the report is done.
+
+<img src="bilder/ablauf.png" alt="Five steps: arrive, dictate, take photos, sign, done" width="100%">
+
+## What it looks like
+
+| Home screen | Preview before locking |
+|---|---|
+| <img src="bilder/app-start.png" alt="Home screen with flat handover, move-out inspection and room handovers"> | <img src="bilder/app-vorschau.png" alt="Preview of a move-out report with made-up data"> |
+
+## Fresh from the workshop: version 2.2
+
+<img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet comes next" width="100%">
+
+While others were carving the Christmas goose, we were tinkering. Version 2.2 is developed and tested on the computer. Next it moves to the tablet, where good old 2.1 keeps working until then.
+
+**First, take a picture of the house.** Every handover now starts outside. One big start button, one photo, and the real building with its address sits at the top of the report. Whoever opens the PDF knows at once which house it is about. The picture also goes into the building directory and replaces the drawn little houses there. They were pretty, but drawn. `[^_^]`
+
+<img src="bilder/app-hausfoto.png" alt="First page of an inspection with building photo and address, made-up data" width="100%">
+
+**Every row can do everything.** The camera used to wake up only when something was broken. But an intact floor is photogenic too. Now every row has a text field, a microphone and a camera, always, no questions asked.
+
+<img src="bilder/app-zeilen.png" alt="Rooms and condition: every row with remark, microphone and camera, made-up data" width="100%">
+
+**Mumbling becomes sentences.** Nobody speaks in print-ready prose in a stairwell. "Uh, there's this scratch on the left, fifteen centimetres, geez" is supposed to become a proper sentence with a full stop and commas. A small language model in a data centre in Berlin is going to do that. It may smooth things out but must not make things up: if it changes a number or swallows a "not", the spoken words count. The wiring is done, only the key is still missing.
+
+**Who are you, and where does the mail go?** The first page has a contact form: name, date of birth, phone, e-mail, old or new address and, if needed, bank details, so that a deposit refund actually arrives. Read the privacy notice, tick the box, sign. That signature starts the handover.
+
+**So who gets the mail?** This used to be a bit of a guessing game. Now there is a summary before the report is locked: building, defects, meters, keys and the whole report to unfold. Below it are all the people involved with their e-mail addresses: tenant, owner and property manager. If an address is missing, the app complains in time, and you add it right there. That still works after locking. `[SEND] [CANCEL] [COFFEE]`
+
+<img src="bilder/app-versenden.png" alt="Dialog before sending with tenant, owner, property manager and one more recipient, made-up data" width="100%">
+
+## Privacy, or: the ID card goes dark
+
+<img src="bilder/dos-datenschutz-en.svg" alt="Green DOS screen: photo and name stay, ID number, date of birth and access number are blacked out, copying to PDF is denied" width="100%">
+
+Actually it is enough to look at an ID card and tick a box. Anyone who voluntarily wants to leave a picture places the card in the frame on the screen. Two windows remain: photo and name. The rest turns black, right there on the tablet, before anything is saved. Across it, in big letters: `KOPIE`, which is German for copy.
+
+<img src="bilder/app-ausweis.png" alt="Made-up ID card after redaction: only photo and name are visible, with the word KOPIE across it" width="100%">
+
+The picture stays in the app, never goes into the PDF and is not passed on to anybody. If someone withdraws their consent, it is deleted. Voice recordings are not kept after recognition. Our motto dates back to the floppy disk era: what isn't on it can't be stolen. `(-_-)zzZ`
+
+## From the wall socket to the cooker hood
+
+The report leads you through the flat room by room. Every item can be marked as fine, defective, missing or not present, with photos and text. Type the text or say it.
+
+| | |
+|---|---|
+| **Rooms** | Walls, ceilings, floors and parquet, windows, doors, balcony |
+| **Technology** | Sockets, lamps, radiators, cooker, extractor hood, smoke detectors |
+| **Meters** | Electricity, gas, water and heating with number, reading and photo |
+| **Keys** | Front door, flat, room, letterbox and basement, with quantity |
+| **Condition** | Paintwork, cleanliness (for example swept clean) and open agreements |
+
+## Photos that speak for themselves
+
+You take photos in the middle of the handover, exactly where you notice something. You stand in front of the scratch in the parquet, tap the item and take the picture. It belongs to the right room and the right spot from the start, and nobody has to work out in the evening which photo goes with which flat.
+
+<img src="bilder/dos-fotos-en.svg" alt="Green DOS screen with an ASCII camera and four sample photos" width="100%">
+
+The finished report shows which photos belong to each item. At the end comes the photo documentation: all pictures in order, numbered and labelled with room and object. When it is taken, every photo of the flat gets a stamp with date, time, address and report number, plus coordinates if the location is known.
+
+<img src="bilder/fotodokumentation.png" alt="Photo documentation from a sample report: keys, scratch in the parquet, cracked socket and electricity meter, each with stamp and caption" width="100%">
+
+That way owners and property managers can still see months later what condition the flat was in on the day, without having been there. Such pictures used to live in a shoebox next to the floppy disks. `[o_o]`
+
+## One report for both sides
+
+Tenant and property manager get the same document. It records what both have seen and signed. Once it is completed it is locked, and nobody can quietly change it any more.
+
+<img src="bilder/beispielprotokoll.png" alt="Sample report with three pages: condition room by room, photo documentation and signatures" width="100%">
+
+<sub>Sample report from the app. Names, pictures, signatures and stamp are made up.</sub>
+
+If somebody refuses to sign or is not there, the handover does not get stuck. The app records the reason and the report can be completed.
+
+Privacy is part of the process: the GDPR notice is shown and confirmed. The reports are stored in a database in Frankfurt, Germany.
+
+## Handover done, invoice draft too
+
+<img src="bilder/dos-rechnung-en.svg" alt="Green DOS screen with an ASCII printer: handover copied into an invoice draft" width="100%">
+
+The key has changed hands and the invoice is already prepared. `o-/\/\  ;-)` If you work with [Kontor](https://github.com/jensklugele/kontor-frei/blob/main/README.en.md), you find every completed handover there with date, building and report number. One tick turns it into an invoice draft for the owner or property manager. Several handovers fit on one invoice, too.
+
+You check the draft and lock it. Only then does Kontor assign the invoice number. After that the invoice is protected against changes, every step is logged, and corrections only work by cancellation. The report number is on the invoice, so the client sees at once what they are paying for. The handover is marked as billed, so nothing gets charged twice.
+
+<img src="bilder/kontor-rechnung.png" alt="The Übergabekontor section in Kontor with open and billed handovers" width="100%">
+
+## Works offline
+
+<img src="bilder/dos-netz-en.svg" alt="Green DOS screen: drive INTERNET not ready, ignore selected, everything is saved on the device" width="100%">
+
+Basements, new buildings and thick walls often mean no signal. That is why version 2.1 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
+
+The address book comes from Kontor. If a building clearly belongs to one customer, their name and e-mail address are already in the report.
+
+**Good to know:** Addresses for a location come from OpenStreetMap. Dictation so far uses the browser's speech recognition. Depending on the device it needs internet and runs through the browser's provider. The app follows German rental practice and does not replace legal advice. If you use it in your own business, have your texts and privacy notices checked.
+
+## Status
+
+<img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.1 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%">
+
+## Where it comes from
+
+Übergabekontor comes from a caretaking business in Leipzig and is used there every day. The ideas were born on building sites, in stairwells and in empty flats. It is developed in conversation with Claude. On top of that come Supabase for the database, IONOS for sending mail and OpenStreetMap for addresses.
+
+The source code will be published here step by step. Ideas and experience from the field are welcome, most easily as an **issue**.
+
+## License
+
+Apache-2.0, see [LICENSE](LICENSE).
+
+## The Kontor universe
+
+| | |
+|---|---|
+| [**Home**](https://github.com/jensklugele/jensklugele/blob/main/README.en.md) | Who is behind this and how it all fits together |
+| [**Kontor**](https://github.com/jensklugele/kontor-frei/blob/main/README.en.md) | Writing invoices, by voice if you like |
+| [**Postkontor**](https://github.com/jensklugele/postkontor/blob/main/README.en.md) | E-mail with an AI on your own computer |
+| [**Hausmeister Hero**](https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md) | The game for after hours |
+
+<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig, Germany<br>Ideas from the trades, code from the AI, data in your own hands.</sub></p>
