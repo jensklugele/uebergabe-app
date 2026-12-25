@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner.svg" alt="Übergabekontor. Übergaben einfach gemacht." width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner.svg"><img src="bilder/banner.svg" alt="Übergabekontor. Übergaben einfach gemacht." width="100%"></picture>
 
 # Übergabekontor
 
@@ -23,7 +23,7 @@ Jede Wohnungsübergabe kennt diesen Moment: Das Klemmbrett liegt auf der Fenster
 
 Wer mit Disketten und dem blinkenden Cursor groß geworden ist, weiß noch: Computer sollten uns einmal Arbeit abnehmen. Hier tun sie es endlich. `:-)`
 
-<img src="bilder/dos-start.svg" alt="Grüner DOS-Bildschirm mit einem Haus aus Satzzeichen: Klemmbrett und Kugelschreiber nicht gefunden, Tablet OK" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-start.svg"><img src="bilder/dos-start.svg" alt="Grüner DOS-Bildschirm mit einem Haus aus Satzzeichen: Klemmbrett und Kugelschreiber nicht gefunden, Tablet OK" width="100%"></picture>
 
 Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. Du betrittst die Wohnung, die App schlägt anhand des Standorts die Anschrift vor. Du gehst durch die Räume und sagst, was du siehst. Die App schreibt mit. Am Ende unterschreiben alle auf dem Display, und das Protokoll ist fertig.
 
@@ -37,7 +37,7 @@ Mit dem Übergabekontor entsteht das Protokoll, während die Übergabe läuft. D
 
 ## Frisch aus der Werkstatt: Fassung 2.2 und 2.3
 
-<img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet ist erledigt" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-werkstatt.svg"><img src="bilder/dos-werkstatt.svg" alt="Grüner DOS-Bildschirm: Hausfoto, Kamera und Mikrofon in jeder Zeile, Kontaktformular und Ausweis-Schwärzung sind fertig. Die KI wartet auf ihren Schlüssel, der Umzug aufs Tablet ist erledigt" width="100%"></picture>
 
 Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. Fassung 2.2 war noch warm, da kam am selben Nachmittag schon die 2.3 hinterher. Beide sind am Rechner getestet und seit dem 25. Dezember 2026 auf dem Server. Die alte 2.1 ist in Rente und spielt jetzt Tetris.
 
@@ -67,7 +67,7 @@ Während andere am ersten Feiertag die Gans tranchieren, wurde hier geschraubt. 
 
 ## Datenschutz, oder: Der Ausweis geht baden
 
-<img src="bilder/dos-datenschutz.svg" alt="Grüner DOS-Bildschirm: Lichtbild und Name bleiben, Ausweisnummer, Geburtsdatum und Zugangsnummer werden geschwärzt, Kopieren ins PDF wird verweigert" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-datenschutz.svg"><img src="bilder/dos-datenschutz.svg" alt="Grüner DOS-Bildschirm: Lichtbild und Name bleiben, Ausweisnummer, Geburtsdatum und Zugangsnummer werden geschwärzt, Kopieren ins PDF wird verweigert" width="100%"></picture>
 
 Eigentlich reicht es, den Ausweis anzuschauen und einen Haken zu setzen. Wer freiwillig ein Bild dalassen möchte, legt die Karte in den Rahmen auf dem Bildschirm. Übrig bleiben zwei Fenster, Lichtbild und Name. Der Rest wird schwarz, und zwar schon auf dem Tablet, bevor etwas gespeichert wird. Quer darüber steht dick `KOPIE`.
 
@@ -91,7 +91,7 @@ Das Protokoll führt Raum für Raum durch die Wohnung. Jeder Punkt lässt sich a
 
 Fotografiert wird mitten in der Übergabe, genau dort, wo etwas auffällt. Du stehst vor dem Kratzer im Parkett, tippst auf den Punkt und machst das Bild. Es gehört damit sofort zum richtigen Raum und zur richtigen Stelle, und niemand muss abends überlegen, welches Foto zu welcher Wohnung gehört.
 
-<img src="bilder/dos-fotos.svg" alt="Grüner DOS-Bildschirm mit einer Kamera aus Satzzeichen und vier Beispielfotos" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-fotos.svg"><img src="bilder/dos-fotos.svg" alt="Grüner DOS-Bildschirm mit einer Kamera aus Satzzeichen und vier Beispielfotos" width="100%"></picture>
 
 Im fertigen Protokoll steht bei jedem Punkt, welche Fotos dazugehören. Am Ende folgt die Fotodokumentation: alle Bilder der Reihe nach, durchnummeriert und mit Raum und Gegenstand beschriftet, vom Fußboden im Flur bis zum Zählerstand. Beim Aufnehmen bekommt jedes Foto einen Stempel mit Datum, Uhrzeit, Anschrift und Protokollnummer, dazu die Koordinaten, wenn der Standort erfasst ist.
 
@@ -113,7 +113,7 @@ Datenschutz gehört zum Ablauf: Die Hinweise nach DSGVO werden vor der Unterschr
 
 ## Übergabe fertig, Rechnungsentwurf auch
 
-<img src="bilder/dos-rechnung.svg" alt="Grüner DOS-Bildschirm mit einem Drucker aus Satzzeichen: Übergabe als Rechnungsentwurf übernommen" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-rechnung.svg"><img src="bilder/dos-rechnung.svg" alt="Grüner DOS-Bildschirm mit einem Drucker aus Satzzeichen: Übergabe als Rechnungsentwurf übernommen" width="100%"></picture>
 
 Der Schlüssel ist übergeben, und die Rechnung ist schon vorbereitet. `o-/\/\  ;-)` Wer mit [Kontor](https://github.com/jensklugele/kontor-frei) arbeitet, findet dort jede abgeschlossene Übergabe mit Datum, Objekt und Protokollnummer. Ein Haken genügt, und daraus wird ein Rechnungsentwurf an den Eigentümer oder die Hausverwaltung. Auch mehrere Übergaben passen auf eine Rechnung.
 
@@ -123,7 +123,7 @@ Du prüfst den Entwurf und schreibst ihn fest. Erst dann vergibt Kontor die Rech
 
 ## Auch ohne Netz
 
-<img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-netz.svg"><img src="bilder/dos-netz.svg" alt="Grüner DOS-Bildschirm: Laufwerk Internet nicht bereit, Ignorieren gewählt, alles wird auf dem Gerät gespeichert" width="100%"></picture>
 
 Im Keller, im Neubau oder hinter dicken Wänden gibt es oft keinen Empfang. Die Fassung 2.3 läuft deshalb komplett auf dem Gerät: Protokoll anlegen, Fotos, Unterschriften, Festschreiben und PDF gehen ohne Internet. Steht das Tablet an einem bekannten Haus, erkennt es die Anschrift am Standort. Bei fremden Häusern merkt es sich den Standort und trägt die Anschrift später nach. Sobald wieder Verbindung da ist, wird alles übertragen.
 
@@ -133,7 +133,7 @@ Das Adressbuch kommt aus Kontor. Gehört das Haus eindeutig zu einem Kunden, ste
 
 ## Stand
 
-<img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.3 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-status.svg"><img src="bilder/dos-status.svg" alt="Grüner DOS-Bildschirm mit Kaffeetasse aus Satzzeichen. Stand: Protokoll auf dem Tablet im Einsatz, Fassung 2.3 online auf Server in Berlin, Betrieb ohne Netz eingebaut, Rechnungsentwurf in Kontor sowie Programme für Mac und Windows als Testversion" width="100%"></picture>
 
 ## Woher das kommt
 

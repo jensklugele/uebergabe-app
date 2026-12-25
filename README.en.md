@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner-en.svg" alt="Übergabekontor. Handovers made easy." width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-en.svg"><img src="bilder/banner-en.svg" alt="Übergabekontor. Handovers made easy." width="100%"></picture>
 
 # Übergabekontor
 
@@ -23,7 +23,7 @@ In Germany, moving in or out of a rented flat usually comes with a walk-through 
 
 If you grew up with floppy disks and a blinking cursor, you remember: computers were once supposed to save us work. Here they finally do. `:-)`
 
-<img src="bilder/dos-start-en.svg" alt="Green DOS screen with an ASCII house: clipboard and pen not found, tablet OK" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-start-en.svg"><img src="bilder/dos-start-en.svg" alt="Green DOS screen with an ASCII house: clipboard and pen not found, tablet OK" width="100%"></picture>
 
 With Übergabekontor the report writes itself while the handover is happening. You enter the flat and the app suggests the address from your location. You walk through the rooms and say what you see. The app takes notes. At the end everybody signs on the screen, and the report is done.
 
@@ -37,7 +37,7 @@ With Übergabekontor the report writes itself while the handover is happening. Y
 
 ## Fresh from the workshop: versions 2.2 and 2.3
 
-<img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet is done" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-werkstatt-en.svg"><img src="bilder/dos-werkstatt-en.svg" alt="Green DOS screen: building photo, camera and microphone in every row, contact form and ID redaction are done. The AI is waiting for its key, the move to the tablet is done" width="100%"></picture>
 
 While others were carving the Christmas goose, we were tinkering. Version 2.2 was still warm when 2.3 followed the same afternoon. Both are tested on the computer and have been live on the server since 25 December 2026. Good old 2.1 has retired and now plays Tetris.
 
@@ -67,7 +67,7 @@ While others were carving the Christmas goose, we were tinkering. Version 2.2 wa
 
 ## Privacy, or: the ID card goes dark
 
-<img src="bilder/dos-datenschutz-en.svg" alt="Green DOS screen: photo and name stay, ID number, date of birth and access number are blacked out, copying to PDF is denied" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-datenschutz-en.svg"><img src="bilder/dos-datenschutz-en.svg" alt="Green DOS screen: photo and name stay, ID number, date of birth and access number are blacked out, copying to PDF is denied" width="100%"></picture>
 
 Actually it is enough to look at an ID card and tick a box. Anyone who voluntarily wants to leave a picture places the card in the frame on the screen. Two windows remain: photo and name. The rest turns black, right there on the tablet, before anything is saved. Across it, in big letters: `KOPIE`, which is German for copy.
 
@@ -91,7 +91,7 @@ The report leads you through the flat room by room. Every item can be marked as 
 
 You take photos in the middle of the handover, exactly where you notice something. You stand in front of the scratch in the parquet, tap the item and take the picture. It belongs to the right room and the right spot from the start, and nobody has to work out in the evening which photo goes with which flat.
 
-<img src="bilder/dos-fotos-en.svg" alt="Green DOS screen with an ASCII camera and four sample photos" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-fotos-en.svg"><img src="bilder/dos-fotos-en.svg" alt="Green DOS screen with an ASCII camera and four sample photos" width="100%"></picture>
 
 The finished report shows which photos belong to each item. At the end comes the photo documentation: all pictures in order, numbered and labelled with room and object. When it is taken, every photo of the flat gets a stamp with date, time, address and report number, plus coordinates if the location is known.
 
@@ -113,7 +113,7 @@ Privacy is part of the process: the GDPR notice is shown and confirmed. The repo
 
 ## Handover done, invoice draft too
 
-<img src="bilder/dos-rechnung-en.svg" alt="Green DOS screen with an ASCII printer: handover copied into an invoice draft" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-rechnung-en.svg"><img src="bilder/dos-rechnung-en.svg" alt="Green DOS screen with an ASCII printer: handover copied into an invoice draft" width="100%"></picture>
 
 The key has changed hands and the invoice is already prepared. `o-/\/\  ;-)` If you work with [Kontor](https://github.com/jensklugele/kontor-frei/blob/main/README.en.md), you find every completed handover there with date, building and report number. One tick turns it into an invoice draft for the owner or property manager. Several handovers fit on one invoice, too.
 
@@ -123,7 +123,7 @@ You check the draft and lock it. Only then does Kontor assign the invoice number
 
 ## Works offline
 
-<img src="bilder/dos-netz-en.svg" alt="Green DOS screen: drive INTERNET not ready, ignore selected, everything is saved on the device" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-netz-en.svg"><img src="bilder/dos-netz-en.svg" alt="Green DOS screen: drive INTERNET not ready, ignore selected, everything is saved on the device" width="100%"></picture>
 
 Basements, new buildings and thick walls often mean no signal. That is why version 2.3 runs entirely on the device: create a report, take photos, sign, lock and make a PDF without internet. If the tablet is at a known building, it recognises the address by location. At unknown buildings it remembers the location and fills in the address later. As soon as there is a connection, everything is transferred.
 
@@ -133,7 +133,7 @@ The address book comes from Kontor. If a building clearly belongs to one custome
 
 ## Status
 
-<img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.3 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-status-en.svg"><img src="bilder/dos-status-en.svg" alt="Green DOS screen with an ASCII coffee mug: report in daily use on the tablet, version 2.3 online on a server in Berlin, offline mode built in, invoice draft and programs for Mac and Windows as test versions" width="100%"></picture>
 
 ## Where it comes from
 
